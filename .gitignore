@@ -24,10 +24,7 @@ wheels/
 *.egg
 
 # Output files
-output/
-*.pdf
-*.txt
-
+output/*
 # IDE
 .vscode/
 .idea/
