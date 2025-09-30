@@ -13,7 +13,7 @@ Perfect for Arabic Islamic lectures, university courses, and educational content
 pip install -r requirements.txt
 ```
 
-### 2. Configure
+### 2. Configure API Key
 Edit `config.py` and add your API key:
 
 ```python
@@ -22,21 +22,17 @@ GEMINI_API_KEY = "your-api-key-here"
 ```
 
 ### 3. Set Your Video URL
-Edit `extract_subtitles.py` (line 115) and replace with your video URL:
+Edit `run.py` (line 14) and replace with your video URL:
 
 ```python
-if __name__ == "__main__":
-    video_url = "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"  # Change this
-    main(video_url, language='ar')
+# Video URL - CHANGE THIS
+video_url = "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+language = "ar"  # or "en" for English
 ```
 
 ### 4. Run
 ```bash
-# Extract subtitles
-python extract_subtitles.py
-
-# Format with AI
-python format_with_ai.py
+python run.py
 ```
 
 Done! Check the `output/` folder.
