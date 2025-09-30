@@ -1,0 +1,4 @@
+youtube-transcript-api==0.6.1
+fpdf==1.7.2
+arabic-reshaper==3.0.0
+python-bidi==0.4.2
